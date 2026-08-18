@@ -7,13 +7,19 @@
       "note": "Near full precision. For 96 GB and up.",
       "repo": "ggml-org/Qwen3.8-27B-GGUF",
       "file": "Qwen3.8-27B-Q8_0.gguf",
-      "bytes": 28600000000,
+      "bytes": 28595763552,
       "draft": {
         "repo": "ggml-org/Qwen3.8-27B-GGUF",
         "file": "mtp-Qwen3.8-27B-Q8_0.gguf",
-        "bytes": 3160000000
+        "bytes": 3164006688
       },
-      "kv_bytes_per_token": 34000,
+      "vision": {
+        "repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "file": "mmproj-Qwen3.8-27B-Q8_0.gguf",
+        "save_as": "mmproj-Qwen3.8-27B-Q8_0.gguf",
+        "bytes": 629247008
+      },
+      "kv_bytes_per_token": 34800,
       "prefill_tok_s": 300.0
     },
     {
@@ -22,13 +28,19 @@
       "note": "The tested default. Speculative decoding gives 35 to 50 tokens a second.",
       "repo": "ggml-org/Qwen3.8-27B-GGUF",
       "file": "Qwen3.8-27B-Q4_K_M.gguf",
-      "bytes": 18970000000,
+      "bytes": 18973870432,
       "draft": {
         "repo": "ggml-org/Qwen3.8-27B-GGUF",
         "file": "mtp-Qwen3.8-27B-Q8_0.gguf",
-        "bytes": 3160000000
+        "bytes": 3164006688
       },
-      "kv_bytes_per_token": 34000,
+      "vision": {
+        "repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "file": "mmproj-Qwen3.8-27B-Q8_0.gguf",
+        "save_as": "mmproj-Qwen3.8-27B-Q8_0.gguf",
+        "bytes": 629247008
+      },
+      "kv_bytes_per_token": 34800,
       "prefill_tok_s": 300.0
     },
     {
@@ -37,9 +49,15 @@
       "note": "Same model, smaller weights, so it fits a 32 GB Mac with room for context.",
       "repo": "unsloth/Qwen3.8-27B-GGUF",
       "file": "Qwen3.8-27B-UD-Q3_K_XL.gguf",
-      "bytes": 13440000000,
+      "bytes": 13441059904,
       "draft": null,
-      "kv_bytes_per_token": 34000,
+      "vision": {
+        "repo": "ggml-org/Qwen3.8-27B-GGUF",
+        "file": "mmproj-Qwen3.8-27B-Q8_0.gguf",
+        "save_as": "mmproj-Qwen3.8-27B-Q8_0.gguf",
+        "bytes": 629247008
+      },
+      "kv_bytes_per_token": 34800,
       "prefill_tok_s": 280.0
     },
     {
@@ -48,10 +66,16 @@
       "note": "A 27B model cannot leave room for context on 24 GB, so this drops to 9B at high quality.",
       "repo": "unsloth/Qwen3.5-9B-GGUF",
       "file": "Qwen3.5-9B-Q6_K.gguf",
-      "bytes": 7460000000,
+      "bytes": 7458301152,
       "draft": null,
-      "kv_bytes_per_token": 12000,
-      "prefill_tok_s": 900.0
+      "vision": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "file": "mmproj-F16.gguf",
+        "save_as": "mmproj-Qwen3.5-9B-F16.gguf",
+        "bytes": 918166080
+      },
+      "kv_bytes_per_token": 17400,
+      "prefill_tok_s": 2300.0
     },
     {
       "min_gib": 12,
@@ -59,10 +83,16 @@
       "note": "Fits a 16 GB Mac and still leaves the machine usable.",
       "repo": "unsloth/Qwen3.5-9B-GGUF",
       "file": "Qwen3.5-9B-Q4_K_M.gguf",
-      "bytes": 5680000000,
+      "bytes": 5680522464,
       "draft": null,
-      "kv_bytes_per_token": 12000,
-      "prefill_tok_s": 950.0
+      "vision": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "file": "mmproj-F16.gguf",
+        "save_as": "mmproj-Qwen3.5-9B-F16.gguf",
+        "bytes": 918166080
+      },
+      "kv_bytes_per_token": 17400,
+      "prefill_tok_s": 2300.0
     },
     {
       "min_gib": 0,
@@ -70,10 +100,16 @@
       "note": "The smallest useful agent. Expect mistakes on long tasks.",
       "repo": "unsloth/Qwen3.5-4B-GGUF",
       "file": "Qwen3.5-4B-Q4_K_M.gguf",
-      "bytes": 2740000000,
+      "bytes": 2740937888,
       "draft": null,
-      "kv_bytes_per_token": 6000,
-      "prefill_tok_s": 1600.0
+      "vision": {
+        "repo": "unsloth/Qwen3.5-4B-GGUF",
+        "file": "mmproj-F16.gguf",
+        "save_as": "mmproj-Qwen3.5-4B-F16.gguf",
+        "bytes": 672423616
+      },
+      "kv_bytes_per_token": 17400,
+      "prefill_tok_s": 3200.0
     }
   ]
 }
